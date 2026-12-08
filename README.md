@@ -7,6 +7,10 @@ A small language model (SLM) running locally through Ollama picks LEFT, RIGHT or
 
 The full plan, with tasks, owners, due dates and checks, lives in the team's Project Plan doc. This README only covers the repository.
 
+## Project Presentation
+
+[View the Final Project Presentation (PDF)](report/Final_Presentation.pdf)
+
 ## Layout
 
 ```
